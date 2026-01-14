@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portal de Drivers | Pós-Formatação</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Central de Drivers</h1>
+        <p>Tudo o que você precisa após instalar seu Windows ou Linux</p>
+        <input type="text" id="searchBar" placeholder="Ex: Nvidia, Realtek, Wi-Fi..." onkeyup="searchDriver()">
+    </header>
+
+    <main id="driverContainer">
+        <section class="card" data-name="nvidia video grafica">
+            <h3>NVIDIA GeForce Experience</h3>
+            <p>Drivers para placas de vídeo GTX e RTX.</p>
+            <a href="COLOQUE_O_LINK_AQUI" class="btn-download">Baixar Driver</a>
+        </section>
+
+        <section class="card" data-name="realtek audio som">
+            <h3>Realtek High Definition Audio</h3>
+            <p>Driver de som padrão para a maioria das placas-mãe.</p>
+            <a href="COLOQUE_O_LINK_AQUI" class="btn-download">Baixar Driver</a>
+        </section>
+
+        <section class="card" data-name="wifi rede wireless lan">
+            <h3>Driver Wireless (Genérico)</h3>
+            <p>Para conexões Wi-Fi e adaptadores USB.</p>
+            <a href="COLOQUE_O_LINK_AQUI" class="btn-download">Baixar Driver</a>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
